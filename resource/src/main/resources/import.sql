@@ -1,0 +1,1 @@
+-- Tables are auto-created by Hibernate ddl-auto: create-drop
